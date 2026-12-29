@@ -1,6 +1,6 @@
 # SeoSoyoung Plugins
 
-Plugin implementations for the [seosoyoung](https://github.com/eiaserinnys/seosoyoung) Slack bot.
+Plugin implementations for the [seosoyoung](https://github.com/eiaserinnys/seosoyoung-slackbot) Slack bot.
 
 This package contains the concrete plugins that extend the bot's capabilities. By separating plugins from the core bot, each plugin can be developed, tested, and deployed independently without modifying the main application.
 
@@ -45,7 +45,7 @@ Automatically translates messages in designated Slack channels. Detects the sour
 ## Requirements
 
 - Python 3.11+
-- The [seosoyoung](https://github.com/eiaserinnys/seosoyoung) main repository (plugins depend on `seosoyoung.plugin_sdk`)
+- The [seosoyoung](https://github.com/eiaserinnys/seosoyoung-slackbot) main repository (plugins depend on `seosoyoung.plugin_sdk`)
 
 ## Installation
 
@@ -54,14 +54,14 @@ Automatically translates messages in designated Slack channels. Detects the sour
 pip install git+https://github.com/eiaserinnys/seosoyoung-plugins.git
 ```
 
-> **Note**: Plugins depend on `seosoyoung.plugin_sdk` from the [main repository](https://github.com/eiaserinnys/seosoyoung). The main repo must be installed in the same environment for imports to work.
+> **Note**: Plugins depend on `seosoyoung.plugin_sdk` from the [main repository](https://github.com/eiaserinnys/seosoyoung-slackbot). The main repo must be installed in the same environment for imports to work.
 
 ## Development
 
 For local development, clone both repositories as siblings:
 
 ```bash
-git clone https://github.com/eiaserinnys/seosoyoung.git
+git clone https://github.com/eiaserinnys/seosoyoung-slackbot.git seosoyoung
 git clone https://github.com/eiaserinnys/seosoyoung-plugins.git
 
 # Directory layout:
